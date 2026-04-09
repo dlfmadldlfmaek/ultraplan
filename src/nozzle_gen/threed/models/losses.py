@@ -36,8 +36,6 @@ def physics_consistency_loss(
     Uses the equivalent (area-based) radius along x.
     """
     p = p_hat_norm * param_std + param_mean
-    c = c_hat_norm.squeeze(1) * contour_mean.unsqueeze(0).new_zeros(0)  # placeholder
-    # Recompute properly:
     c = c_hat_norm.squeeze(1) * contour_std.unsqueeze(0) + contour_mean.unsqueeze(0)
     # c shape: (B, NTHETA, NX). Area along x:
     A = 0.5 * c.pow(2).sum(dim=1) * (2.0 * torch.pi / c.shape[1])  # (B, NX)
