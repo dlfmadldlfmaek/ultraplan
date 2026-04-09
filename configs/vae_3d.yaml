@@ -1,0 +1,28 @@
+data:
+  sources:
+    - kind: npz_3d
+      path: data/synthetic_3d.npz
+      weight: 1.0
+  stats: data/stats_3d.json
+  batch_size: 256
+  val_split: 0.1
+  num_workers: 0
+model:
+  z_dim: 32
+  param_dim: 15
+  ntheta: 16
+  nx: 128
+loss:
+  lambda_p: 1.0
+  lambda_phys: 0.5
+  beta_warmup_epochs: 5
+  beta_max: 1.0
+train:
+  epochs: 80
+  lr: 2.0e-4
+  weight_decay: 1.0e-4
+  amp: true
+  device: cuda
+  out_dir: runs/vae_3d
+  seed: 42
+  log_every: 50

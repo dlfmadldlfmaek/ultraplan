@@ -8,7 +8,7 @@ import numpy as np
 import torch
 from torch.utils.data import Dataset
 
-from .loaders import load_user_csv, load_user_npz
+from .loaders import load_reference_nozzles, load_user_csv, load_user_npz
 from .normalize import Stats, normalize_contour, normalize_params
 
 
@@ -19,6 +19,9 @@ def _load_source(spec: dict) -> tuple[np.ndarray, np.ndarray]:
         return load_user_npz(path)
     if kind == "csv":
         return load_user_csv(path)
+    if kind == "reference":
+        augment = int(spec.get("augment", 64))
+        return load_reference_nozzles(path, augment=augment)
     raise ValueError(f"unknown source kind: {kind}")
 
 

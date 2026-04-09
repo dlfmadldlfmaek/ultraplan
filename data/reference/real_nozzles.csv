@@ -1,0 +1,13 @@
+name,manufacturer,fuel,type_class,throat_radius_m,expansion_ratio,chamber_radius_m,chamber_length_m,exit_angle_deg,initial_div_angle_deg,nozzle_length_m,gamma,T_chamber_K,P_chamber_Pa,MW_kg_kmol,Isp_vac_published_s,notes
+Merlin 1D SL,SpaceX,kerolox,bell,0.245,16.0,0.55,1.20,11.0,30.0,2.20,1.20,3550,9.7e6,22.0,311,Falcon 9 first stage sea level
+Merlin 1D Vacuum,SpaceX,kerolox,bell,0.245,165.0,0.55,1.20,5.5,33.0,3.30,1.20,3550,9.7e6,22.0,348,Falcon 9 second stage
+RL-10A-4-2,Aerojet Rocketdyne,hydrolox,bell,0.057,84.0,0.16,0.35,7.0,30.0,1.55,1.22,3500,3.9e6,14.0,451,Centaur upper stage
+RS-25,Aerojet Rocketdyne,hydrolox,bell,0.130,69.0,0.45,0.50,5.5,32.0,3.10,1.22,3600,20.6e6,14.0,452,Space Shuttle / SLS core
+J-2,Rocketdyne,hydrolox,bell,0.262,27.5,0.62,0.80,4.0,28.0,2.85,1.22,3500,5.4e6,14.0,421,Saturn V upper stages
+F-1,Rocketdyne,kerolox,bell,0.450,16.0,1.10,1.40,7.0,30.0,3.43,1.20,3700,7.0e6,22.0,304,Saturn V first stage
+Vulcain 2,ArianeGroup,hydrolox,bell,0.130,58.5,0.40,0.55,4.5,32.0,3.00,1.22,3550,11.7e6,14.0,431,Ariane 5 core
+Raptor SL,SpaceX,methalox,bell,0.205,40.0,0.55,1.00,8.0,32.0,2.45,1.21,3700,30.0e6,21.0,330,Starship booster
+Raptor Vacuum,SpaceX,methalox,bell,0.205,90.0,0.55,1.00,5.0,32.0,3.20,1.21,3700,30.0e6,21.0,378,Starship upper
+Rutherford,Rocket Lab,kerolox,bell,0.030,40.0,0.07,0.18,7.5,30.0,0.55,1.20,3500,8.0e6,22.0,343,Electron upper stage vacuum
+NK-33,Kuznetsov,kerolox,bell,0.150,27.0,0.40,0.60,7.0,30.0,1.85,1.20,3650,14.8e6,22.0,331,Russian closed-cycle
+RD-180,NPO Energomash,kerolox,bell,0.165,36.4,0.42,0.60,6.5,32.0,2.40,1.20,3700,26.7e6,22.0,338,Atlas V first stage

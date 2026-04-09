@@ -3,6 +3,10 @@ data:
     - kind: npz
       path: data/synthetic.npz
       weight: 1.0
+    - kind: reference
+      path: data/reference/real_nozzles.csv
+      augment: 128
+      weight: 5.0
   stats: data/stats.json
   batch_size: 256
   val_split: 0.1
