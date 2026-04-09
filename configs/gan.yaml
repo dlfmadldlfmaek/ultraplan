@@ -1,0 +1,27 @@
+data:
+  sources:
+    - kind: npz
+      path: data/synthetic.npz
+      weight: 1.0
+  stats: data/stats.json
+  batch_size: 128
+  val_split: 0.05
+  num_workers: 0
+model:
+  z_dim: 64
+  param_dim: 12
+  contour_len: 128
+loss:
+  lambda_gp: 10.0
+  lambda_phys: 0.2
+  critic_iters: 5
+train:
+  epochs: 10
+  lr: 1.0e-4
+  betas: [0.0, 0.9]
+  amp: true
+  device: cuda
+  out_dir: runs/gan
+  seed: 42
+  log_every: 50
+  init_from: null

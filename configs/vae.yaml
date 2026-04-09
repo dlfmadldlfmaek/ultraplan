@@ -1,0 +1,27 @@
+data:
+  sources:
+    - kind: npz
+      path: data/synthetic.npz
+      weight: 1.0
+  stats: data/stats.json
+  batch_size: 256
+  val_split: 0.1
+  num_workers: 0
+model:
+  z_dim: 16
+  param_dim: 12
+  contour_len: 128
+loss:
+  lambda_p: 1.0
+  lambda_phys: 0.5
+  beta_warmup_epochs: 5
+  beta_max: 1.0
+train:
+  epochs: 15
+  lr: 2.0e-4
+  weight_decay: 1.0e-4
+  amp: true
+  device: cuda
+  out_dir: runs/vae
+  seed: 42
+  log_every: 50
